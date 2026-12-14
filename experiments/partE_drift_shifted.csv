@@ -1,0 +1,8 @@
+comparison,feature,bins,KS statistic,KS p-value,PSI,status,model_feature
+train_vs_shifted_test,items,6,0.008047658862876254,0.9996196957539176,0.000743791914791719,no drift,True
+train_vs_shifted_test,order_value_inr,10,0.013273411371237458,0.8861135851211139,0.0016764768022166237,no drift,True
+train_vs_shifted_test,distance_km,10,0.6178446143052324,3.41e-321,4.89024476378056,significant drift,True
+train_vs_shifted_test,prep_time_min,10,0.014360506265292339,0.832381302490443,0.0029712681535189437,no drift,True
+train_vs_shifted_test,rider_load,5,0.004768656924080175,0.999999999992189,0.0008990021621271846,no drift,True
+train_vs_shifted_test,promo_used,1,0.008047658862876254,0.9996196957539176,0.0,no drift,True
+train_vs_shifted_test,weather,4,,,0.2325588043374708,significant drift,True

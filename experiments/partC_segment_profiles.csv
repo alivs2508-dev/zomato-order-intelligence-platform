@@ -1,0 +1,4 @@
+segment,customers,monthly_orders,avg_order_value_inr,promo_share,late_night_share,business_segment,recommended_action
+0,338,5.0759763313609465,647.2679289940828,0.1501183431952663,0.4015976331360947,Late-night premium regulars,Offer reliable late-night availability and a loyalty reward for repeat premium baskets.
+1,842,3.063040380047506,280.61847980997624,0.10084323040380047,0.05445368171021378,Occasional convenience customers,Send a low-frequency reminder with dependable nearby restaurant choices.
+2,620,9.007887096774194,421.3138064516129,0.45079032258064516,0.09741935483870967,Frequent promotion-led customers,"Use targeted, margin-capped offers and test whether rewards can shift some orders to non-peak periods."

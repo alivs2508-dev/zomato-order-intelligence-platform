@@ -1,0 +1,109 @@
+file,column_or_key,classification,decision
+anomaly_truth.csv,order_id,direct identifier,exclude from prediction logs
+customers.csv,customer_id,direct identifier,exclude from prediction logs
+customers.csv,city,quasi-identifier,exclude from prediction logs
+customers.csv,monthly_orders,non-identifying,aggregate or omit unless operationally necessary
+customers.csv,avg_order_value_inr,non-identifying,aggregate or omit unless operationally necessary
+customers.csv,promo_share,non-identifying,aggregate or omit unless operationally necessary
+customers.csv,late_night_share,non-identifying,aggregate or omit unless operationally necessary
+golden_set.json,expected_doc_id,non-identifying,aggregate or omit unless operationally necessary
+golden_set.json,question,non-identifying,aggregate or omit unless operationally necessary
+help_center.json,doc_id,non-identifying,aggregate or omit unless operationally necessary
+help_center.json,text,non-identifying,aggregate or omit unless operationally necessary
+interactions.csv,user_id,quasi-identifier,exclude from prediction logs
+interactions.csv,restaurant_id,quasi-identifier,exclude from prediction logs
+interactions.csv,rating,non-identifying,aggregate or omit unless operationally necessary
+oos_questions.json,question,non-identifying,aggregate or omit unless operationally necessary
+oos_questions.json,type,non-identifying,aggregate or omit unless operationally necessary
+orders.csv,order_id,direct identifier,exclude from prediction logs
+orders.csv,customer_id,direct identifier,exclude from prediction logs
+orders.csv,restaurant_id,quasi-identifier,exclude from prediction logs
+orders.csv,order_ts,quasi-identifier,exclude from prediction logs
+orders.csv,city,quasi-identifier,exclude from prediction logs
+orders.csv,items,non-identifying,aggregate or omit unless operationally necessary
+orders.csv,order_value_inr,non-identifying,aggregate or omit unless operationally necessary
+orders.csv,distance_km,non-identifying,aggregate or omit unless operationally necessary
+orders.csv,prep_time_min,non-identifying,aggregate or omit unless operationally necessary
+orders.csv,rider_load,non-identifying,aggregate or omit unless operationally necessary
+orders.csv,weather,quasi-identifier,exclude from prediction logs
+orders.csv,payment_mode,quasi-identifier,exclude from prediction logs
+orders.csv,promo_used,non-identifying,aggregate or omit unless operationally necessary
+orders.csv,delivery_time_min,non-identifying,aggregate or omit unless operationally necessary
+orders.csv,cancelled,non-identifying,aggregate or omit unless operationally necessary
+orders.csv,refund_issued,non-identifying,aggregate or omit unless operationally necessary
+restaurants.csv,restaurant_id,quasi-identifier,exclude from prediction logs
+restaurants.csv,cuisine,non-identifying,aggregate or omit unless operationally necessary
+restaurants.csv,rating,non-identifying,aggregate or omit unless operationally necessary
+restaurants.csv,avg_prep_min,non-identifying,aggregate or omit unless operationally necessary
+restaurants.csv,price_tier,non-identifying,aggregate or omit unless operationally necessary
+test.csv,order_id,direct identifier,exclude from prediction logs
+test.csv,customer_id,direct identifier,exclude from prediction logs
+test.csv,restaurant_id,quasi-identifier,exclude from prediction logs
+test.csv,order_ts,quasi-identifier,exclude from prediction logs
+test.csv,city,quasi-identifier,exclude from prediction logs
+test.csv,items,non-identifying,aggregate or omit unless operationally necessary
+test.csv,order_value_inr,non-identifying,aggregate or omit unless operationally necessary
+test.csv,distance_km,non-identifying,aggregate or omit unless operationally necessary
+test.csv,prep_time_min,non-identifying,aggregate or omit unless operationally necessary
+test.csv,rider_load,non-identifying,aggregate or omit unless operationally necessary
+test.csv,weather,quasi-identifier,exclude from prediction logs
+test.csv,payment_mode,quasi-identifier,exclude from prediction logs
+test.csv,promo_used,non-identifying,aggregate or omit unless operationally necessary
+test.csv,delivery_time_min,non-identifying,aggregate or omit unless operationally necessary
+test.csv,cancelled,non-identifying,aggregate or omit unless operationally necessary
+test.csv,refund_issued,non-identifying,aggregate or omit unless operationally necessary
+test.csv,is_value_outlier,non-identifying,aggregate or omit unless operationally necessary
+test_imputed.csv,order_id,direct identifier,exclude from prediction logs
+test_imputed.csv,customer_id,direct identifier,exclude from prediction logs
+test_imputed.csv,restaurant_id,quasi-identifier,exclude from prediction logs
+test_imputed.csv,order_ts,quasi-identifier,exclude from prediction logs
+test_imputed.csv,city,quasi-identifier,exclude from prediction logs
+test_imputed.csv,items,non-identifying,aggregate or omit unless operationally necessary
+test_imputed.csv,order_value_inr,non-identifying,aggregate or omit unless operationally necessary
+test_imputed.csv,distance_km,non-identifying,aggregate or omit unless operationally necessary
+test_imputed.csv,prep_time_min,non-identifying,aggregate or omit unless operationally necessary
+test_imputed.csv,rider_load,non-identifying,aggregate or omit unless operationally necessary
+test_imputed.csv,weather,quasi-identifier,exclude from prediction logs
+test_imputed.csv,payment_mode,quasi-identifier,exclude from prediction logs
+test_imputed.csv,promo_used,non-identifying,aggregate or omit unless operationally necessary
+test_imputed.csv,delivery_time_min,non-identifying,aggregate or omit unless operationally necessary
+test_imputed.csv,cancelled,non-identifying,aggregate or omit unless operationally necessary
+test_imputed.csv,refund_issued,non-identifying,aggregate or omit unless operationally necessary
+test_imputed.csv,is_value_outlier,non-identifying,aggregate or omit unless operationally necessary
+tickets.csv,ticket_id,direct identifier,exclude from prediction logs
+tickets.csv,text,non-identifying,aggregate or omit unless operationally necessary
+tickets.csv,category,non-identifying,aggregate or omit unless operationally necessary
+train.csv,order_id,direct identifier,exclude from prediction logs
+train.csv,customer_id,direct identifier,exclude from prediction logs
+train.csv,restaurant_id,quasi-identifier,exclude from prediction logs
+train.csv,order_ts,quasi-identifier,exclude from prediction logs
+train.csv,city,quasi-identifier,exclude from prediction logs
+train.csv,items,non-identifying,aggregate or omit unless operationally necessary
+train.csv,order_value_inr,non-identifying,aggregate or omit unless operationally necessary
+train.csv,distance_km,non-identifying,aggregate or omit unless operationally necessary
+train.csv,prep_time_min,non-identifying,aggregate or omit unless operationally necessary
+train.csv,rider_load,non-identifying,aggregate or omit unless operationally necessary
+train.csv,weather,quasi-identifier,exclude from prediction logs
+train.csv,payment_mode,quasi-identifier,exclude from prediction logs
+train.csv,promo_used,non-identifying,aggregate or omit unless operationally necessary
+train.csv,delivery_time_min,non-identifying,aggregate or omit unless operationally necessary
+train.csv,cancelled,non-identifying,aggregate or omit unless operationally necessary
+train.csv,refund_issued,non-identifying,aggregate or omit unless operationally necessary
+train.csv,is_value_outlier,non-identifying,aggregate or omit unless operationally necessary
+train_imputed.csv,order_id,direct identifier,exclude from prediction logs
+train_imputed.csv,customer_id,direct identifier,exclude from prediction logs
+train_imputed.csv,restaurant_id,quasi-identifier,exclude from prediction logs
+train_imputed.csv,order_ts,quasi-identifier,exclude from prediction logs
+train_imputed.csv,city,quasi-identifier,exclude from prediction logs
+train_imputed.csv,items,non-identifying,aggregate or omit unless operationally necessary
+train_imputed.csv,order_value_inr,non-identifying,aggregate or omit unless operationally necessary
+train_imputed.csv,distance_km,non-identifying,aggregate or omit unless operationally necessary
+train_imputed.csv,prep_time_min,non-identifying,aggregate or omit unless operationally necessary
+train_imputed.csv,rider_load,non-identifying,aggregate or omit unless operationally necessary
+train_imputed.csv,weather,quasi-identifier,exclude from prediction logs
+train_imputed.csv,payment_mode,quasi-identifier,exclude from prediction logs
+train_imputed.csv,promo_used,non-identifying,aggregate or omit unless operationally necessary
+train_imputed.csv,delivery_time_min,non-identifying,aggregate or omit unless operationally necessary
+train_imputed.csv,cancelled,non-identifying,aggregate or omit unless operationally necessary
+train_imputed.csv,refund_issued,non-identifying,aggregate or omit unless operationally necessary
+train_imputed.csv,is_value_outlier,non-identifying,aggregate or omit unless operationally necessary

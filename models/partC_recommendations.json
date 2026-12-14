@@ -1,0 +1,68 @@
+{
+  "1": [
+    {
+      "restaurant_id": 71,
+      "predicted_rating": 2.469076
+    },
+    {
+      "restaurant_id": 58,
+      "predicted_rating": 2.343936
+    },
+    {
+      "restaurant_id": 56,
+      "predicted_rating": 2.288605
+    },
+    {
+      "restaurant_id": 46,
+      "predicted_rating": 2.282392
+    },
+    {
+      "restaurant_id": 6,
+      "predicted_rating": 2.278685
+    }
+  ],
+  "2": [
+    {
+      "restaurant_id": 42,
+      "predicted_rating": 4.781524
+    },
+    {
+      "restaurant_id": 68,
+      "predicted_rating": 4.723649
+    },
+    {
+      "restaurant_id": 10,
+      "predicted_rating": 4.698831
+    },
+    {
+      "restaurant_id": 8,
+      "predicted_rating": 4.680101
+    },
+    {
+      "restaurant_id": 59,
+      "predicted_rating": 4.644614
+    }
+  ],
+  "3": [
+    {
+      "restaurant_id": 1,
+      "predicted_rating": 4.0
+    },
+    {
+      "restaurant_id": 11,
+      "predicted_rating": 4.0
+    },
+    {
+      "restaurant_id": 12,
+      "predicted_rating": 4.0
+    },
+    {
+      "restaurant_id": 13,
+      "predicted_rating": 4.0
+    },
+    {
+      "restaurant_id": 14,
+      "predicted_rating": 4.0
+    }
+  ]
+}

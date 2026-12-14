@@ -1,0 +1,4 @@
+risk_band,threshold_rule,test_orders,expected_per_1000,cost_implication
+No action,p < 0.05,1471,614.9665551839465,Lowest operational cost; residual cancellation risk remains.
+Proactive confirmation,0.05 <= p < 0.10,486,203.1772575250836,Low message cost; may create unnecessary customer contacts.
+Human support call,p >= 0.10,435,181.8561872909699,Highest staff cost; prioritise only high-risk orders.

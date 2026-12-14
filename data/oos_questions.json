@@ -1,0 +1,10 @@
+[
+ {"question":"Do you deliver meals to London?","type":"near-domain"},
+ {"question":"Can I schedule a catering order for 500 guests next year?","type":"near-domain"},
+ {"question":"Which restaurants offer a diabetic meal plan?","type":"near-domain"},
+ {"question":"Can I book a table at a restaurant through the app?","type":"near-domain"},
+ {"question":"What is the capital of France?","type":"far-domain"},
+ {"question":"Explain how photosynthesis works.","type":"far-domain"},
+ {"question":"Who won the 2018 FIFA World Cup?","type":"far-domain"},
+ {"question":"Write a Python program to sort a binary tree.","type":"far-domain"}
+]
